@@ -8,6 +8,7 @@
 ## Task for release (reserved for admins of the project)
 
 * Update the version in `version.rb`
+* Update the CHANGELOG.md header
 * `gem build gyro.gemspec`
 * `gem install gyro-x.y.z.gem`
 * Quickly the gem in practice, especially `gyro --version`
