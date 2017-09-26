@@ -11,7 +11,7 @@
 * Update the CHANGELOG.md header
 * `gem build gyro.gemspec`
 * `gem install gyro-x.y.z.gem`
-* Quickly the gem in practice, especially `gyro --version`
+* Quickly test the gem in practice, especially `gyro --version`
 * Make a GIT tag
 * Make a GitHub Release, copy/pasting the entries in the CHANGELOG for that version
 * `gem push gyro-x.y.z.gem`
