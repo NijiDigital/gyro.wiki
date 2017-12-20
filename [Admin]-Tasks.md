@@ -9,6 +9,7 @@
 
 * Update the version in `version.rb`
 * Update the CHANGELOG.md header
+* Run `bundle exec rspec` & `bundle exec rubocop`
 * `gem build gyro.gemspec`
 * `gem install gyro-x.y.z.gem`
 * Quickly test the gem in practice, especially `gyro --version`
