@@ -14,5 +14,5 @@
 * `gem install gyro-x.y.z.gem`
 * Quickly test the gem in practice, especially `gyro --version`
 * Make a GIT tag
-* Make a GitHub Release, copy/pasting the entries in the CHANGELOG for that version
+* Make a [GitHub Release](https://github.com/NijiDigital/gyro/releases/new), copy/pasting the entries in the CHANGELOG for that version
 * `gem push gyro-x.y.z.gem`
